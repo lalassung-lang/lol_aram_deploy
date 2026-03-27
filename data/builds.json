@@ -1,0 +1,6278 @@
+{
+  "meta": {
+    "last_updated": "2026-03-27",
+    "patch": "16.6",
+    "note": "칼바람 나락(ARAM) 전용 빌드 데이터. 패치마다 업데이트 필요."
+  },
+  "champions": {
+    "Aatrox": {
+      "name_ko": "아트록스",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 49.5,
+      "pick_rate": 4.2,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Serylda's Grudge",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > E > W",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "칼바람 체력 회복 감소 너프가 있어 방어 아이템 비중을 높이세요. 눈덩이로 진입 후 Q 3단 콤보가 효과적입니다."
+    },
+    "Ahri": {
+      "name_ko": "아리",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Akali": {
+      "name_ko": "아칼리",
+      "role": "암살자",
+      "tier": "C",
+      "win_rate": 47.8,
+      "pick_rate": 5.1,
+      "core_items": [
+        "Shadowflame",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Banshee's Veil"
+      ],
+      "boots": [
+        "Sorcerer's Shoes",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > E > W",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Presence of Mind",
+          "Coup de Grace"
+        ]
+      },
+      "tips": "칼바람에서 은신 활용이 제한적입니다. 눈덩이 + R로 후방 원딜 암살에 집중하세요."
+    },
+    "Akshan": {
+      "name_ko": "아크샨",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Alistar": {
+      "name_ko": "알리스타",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Ambessa": {
+      "name_ko": "암베사",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Amumu": {
+      "name_ko": "아무무",
+      "role": "탱커",
+      "tier": "A",
+      "win_rate": 53.2,
+      "pick_rate": 6.1,
+      "core_items": [
+        "Sunfire Aegis",
+        "Abyssal Mask",
+        "Thornmail"
+      ],
+      "situational_items": [
+        "Warmog's Armor",
+        "Randuin's Omen",
+        "Spirit Visage"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > E > W > Q",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "궁 하나로 팀파이트 결정 가능. 눈덩이 + Q + R 콤보로 이니시하세요. 2번째 궁까지 살아남는 게 중요합니다."
+    },
+    "Anivia": {
+      "name_ko": "애니비아",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Annie": {
+      "name_ko": "애니",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Aphelios": {
+      "name_ko": "아펠리오스",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Ashe": {
+      "name_ko": "애쉬",
+      "role": "원딜",
+      "tier": "A",
+      "win_rate": 53.8,
+      "pick_rate": 7.5,
+      "core_items": [
+        "Imperial Mandate",
+        "Muramana",
+        "Black Cleaver"
+      ],
+      "situational_items": [
+        "Mortal Reminder",
+        "Serylda's Grudge",
+        "Runaan's Hurricane"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity",
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "W 슬로우 + 만데이트 조합이 매우 강력합니다. R은 이니시용으로 쿨 돌 때마다 적극 사용하세요."
+    },
+    "AurelionSol": {
+      "name_ko": "아우렐리온 솔",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Aurora": {
+      "name_ko": "오로라",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Azir": {
+      "name_ko": "아지르",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Bard": {
+      "name_ko": "바드",
+      "role": "서포터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "아군 보호와 유틸리티가 핵심입니다. 힐/쉴드를 극대화하는 서포터 빌드를 추천합니다."
+    },
+    "Belveth": {
+      "name_ko": "벨베스",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Blitzcrank": {
+      "name_ko": "블리츠크랭크",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 51.5,
+      "pick_rate": 5.8,
+      "core_items": [
+        "Dead Man's Plate",
+        "Warmog's Armor",
+        "Frozen Heart"
+      ],
+      "situational_items": [
+        "Thornmail",
+        "Spirit Visage",
+        "Gargoyle Stoneplate"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Boots of Swiftness"
+      ],
+      "skill_order": "R > Q > E > W",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Second Wind",
+          "Unflinching"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "Q 한 방이 게임을 결정합니다. 미니언 뒤에 숨은 적이 아닌 노출된 적을 노리세요. 눈덩이 + Q 콤보도 유효합니다."
+    },
+    "Brand": {
+      "name_ko": "브랜드",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.5,
+      "pick_rate": 7.8,
+      "core_items": [
+        "Liandry's Torment",
+        "Rylai's Crystal Scepter",
+        "Shadowflame"
+      ],
+      "situational_items": [
+        "Morellonomicon",
+        "Void Staff",
+        "Zhonya's Hourglass"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > W > E > Q",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Dark Harvest",
+        "primary_runes": [
+          "Cheap Shot",
+          "Eyeball Collection",
+          "Ultimate Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "패시브 화상이 핵심 딜. 5인 밀집 상태에서 R 사용 시 팀 전멸 가능. 리안드리 필수 아이템입니다."
+    },
+    "Braum": {
+      "name_ko": "브라움",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Briar": {
+      "name_ko": "브라이어",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Caitlyn": {
+      "name_ko": "케이틀린",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.2,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Infinity Edge",
+        "Rapid Firecannon",
+        "Bloodthirster"
+      ],
+      "situational_items": [
+        "Lord Dominik's Regards",
+        "Mortal Reminder",
+        "Statikk Shiv"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Fleet Footwork",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Bloodline",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "긴 사거리를 살려 안전하게 딜링하세요. W 트랩을 부시와 좁은 길목에 설치하면 효과적입니다."
+    },
+    "Camille": {
+      "name_ko": "카밀",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Cassiopeia": {
+      "name_ko": "카시오페아",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Chogath": {
+      "name_ko": "초가스",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Corki": {
+      "name_ko": "코르키",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Darius": {
+      "name_ko": "다리우스",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.2,
+      "pick_rate": 3.8,
+      "core_items": [
+        "Dead Man's Plate",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Warmog's Armor",
+        "Spirit Visage",
+        "Sterak's Gage"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > E > W",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Unflinching"
+        ]
+      },
+      "tips": "접근이 어려우므로 눈덩이 필수입니다. 5스택 출혈 후 R 연쇄 리셋이 핵심. 탱키하게 빌드하세요."
+    },
+    "Diana": {
+      "name_ko": "다이애나",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Nashor's Tooth",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Shadowflame"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Tenacity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 빌드로 지속 전투에 강합니다. 존야가 핵심 아이템이며, 팀파이트 진입 타이밍을 잘 잡으세요."
+    },
+    "DrMundo": {
+      "name_ko": "문도 박사",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Draven": {
+      "name_ko": "드레이븐",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Ekko": {
+      "name_ko": "에코",
+      "role": "암살자",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Shadowflame",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Banshee's Veil"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 암살자는 폭딜이 핵심입니다. 눈덩이 + 궁 콤보로 적 핵심 딜러를 제거하세요."
+    },
+    "Elise": {
+      "name_ko": "엘리스",
+      "role": "암살자",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Shadowflame",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Banshee's Veil"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 암살자는 폭딜이 핵심입니다. 눈덩이 + 궁 콤보로 적 핵심 딜러를 제거하세요."
+    },
+    "Evelynn": {
+      "name_ko": "이블린",
+      "role": "암살자",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Shadowflame",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Banshee's Veil"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 암살자는 폭딜이 핵심입니다. 눈덩이 + 궁 콤보로 적 핵심 딜러를 제거하세요."
+    },
+    "Ezreal": {
+      "name_ko": "이즈리얼",
+      "role": "원딜",
+      "tier": "A",
+      "win_rate": 51.3,
+      "pick_rate": 8.2,
+      "core_items": [
+        "Muramana",
+        "Essence Reaver",
+        "Navori Quickblades"
+      ],
+      "situational_items": [
+        "Serylda's Grudge",
+        "Bloodthirster",
+        "Lord Dominik's Regards"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > Q > E > W",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "Q 포킹으로 꾸준히 딜링하세요. R은 쿨타임마다 적극 사용. E는 생존용으로 아껴두세요."
+    },
+    "Fiddlesticks": {
+      "name_ko": "피들스틱",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Fiora": {
+      "name_ko": "피오라",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Fizz": {
+      "name_ko": "피즈",
+      "role": "암살자",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Shadowflame",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Banshee's Veil"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 암살자는 폭딜이 핵심입니다. 눈덩이 + 궁 콤보로 적 핵심 딜러를 제거하세요."
+    },
+    "Galio": {
+      "name_ko": "갈리오",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Gangplank": {
+      "name_ko": "갱플랭크",
+      "role": "파이터",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Garen": {
+      "name_ko": "가렌",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 49.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Dead Man's Plate",
+        "Mortal Reminder",
+        "Black Cleaver"
+      ],
+      "situational_items": [
+        "Warmog's Armor",
+        "Spirit Visage",
+        "Sterak's Gage"
+      ],
+      "boots": [
+        "Berserker's Greaves",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > E > Q > W",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Overgrowth"
+        ]
+      },
+      "tips": "접근이 최대 과제입니다. 눈덩이로 진입 후 Q-E-R 콤보. 패시브 체력 재생을 활용해 지구전을 펼치세요."
+    },
+    "Gnar": {
+      "name_ko": "나르",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Gragas": {
+      "name_ko": "그라가스",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Nashor's Tooth",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Shadowflame"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Tenacity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 빌드로 지속 전투에 강합니다. 존야가 핵심 아이템이며, 팀파이트 진입 타이밍을 잘 잡으세요."
+    },
+    "Graves": {
+      "name_ko": "그레이브즈",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Gwen": {
+      "name_ko": "그웬",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Nashor's Tooth",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Shadowflame"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Tenacity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 빌드로 지속 전투에 강합니다. 존야가 핵심 아이템이며, 팀파이트 진입 타이밍을 잘 잡으세요."
+    },
+    "Hecarim": {
+      "name_ko": "헤카림",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Heimerdinger": {
+      "name_ko": "하이머딩거",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Hwei": {
+      "name_ko": "흐웨이",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Illaoi": {
+      "name_ko": "일라오이",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Irelia": {
+      "name_ko": "이렐리아",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Ivern": {
+      "name_ko": "아이번",
+      "role": "서포터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "아군 보호와 유틸리티가 핵심입니다. 힐/쉴드를 극대화하는 서포터 빌드를 추천합니다."
+    },
+    "Janna": {
+      "name_ko": "잔나",
+      "role": "서포터",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "아군 보호와 유틸리티가 핵심입니다. 힐/쉴드를 극대화하는 서포터 빌드를 추천합니다."
+    },
+    "JarvanIV": {
+      "name_ko": "자르반 4세",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Jax": {
+      "name_ko": "잭스",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Jayce": {
+      "name_ko": "제이스",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.5,
+      "pick_rate": 4.0,
+      "core_items": [
+        "Eclipse",
+        "Muramana",
+        "Serylda's Grudge"
+      ],
+      "situational_items": [
+        "Edge of Night",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "Q > E > W",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Absolute Focus",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "원거리 Q-E 가속 포킹이 핵심 딜 소스입니다. 근접 변신은 마무리 때만 사용하세요."
+    },
+    "Jhin": {
+      "name_ko": "진",
+      "role": "원딜",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.8,
+      "core_items": [
+        "The Collector",
+        "Rapid Firecannon",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Lord Dominik's Regards",
+        "Edge of Night",
+        "Bloodthirster"
+      ],
+      "boots": [
+        "Boots of Swiftness"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Dark Harvest",
+        "primary_runes": [
+          "Taste of Blood",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Presence of Mind",
+          "Coup de Grace"
+        ]
+      },
+      "tips": "W와 R의 장거리 딜링이 강력합니다. 4번째 총알 타이밍에 맞춰 공격하세요. E 덫으로 시야 확보도 가능합니다."
+    },
+    "Jinx": {
+      "name_ko": "징크스",
+      "role": "원딜",
+      "tier": "A",
+      "win_rate": 52.3,
+      "pick_rate": 7.2,
+      "core_items": [
+        "Kraken Slayer",
+        "Runaan's Hurricane",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "패시브 발동 시 팀파이트 클린업이 가능합니다. 로켓(Q)으로 광역 딜, W로 장거리 포킹하세요."
+    },
+    "KSante": {
+      "name_ko": "크산테",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Kaisa": {
+      "name_ko": "카이사",
+      "role": "원딜",
+      "tier": "A",
+      "win_rate": 51.8,
+      "pick_rate": 7.0,
+      "core_items": [
+        "Nashor's Tooth",
+        "Rabadon's Deathcap",
+        "Zhonya's Hourglass"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Shadowflame",
+        "Lich Bane"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Presence of Mind",
+          "Coup de Grace"
+        ]
+      },
+      "tips": "AP 빌드가 칼바람에서 훨씬 강력합니다. W 포킹으로 꾸준히 딜하고, W 진화 후 장거리 폭격이 가능합니다."
+    },
+    "Kalista": {
+      "name_ko": "칼리스타",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Karma": {
+      "name_ko": "카르마",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Karthus": {
+      "name_ko": "카서스",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Kassadin": {
+      "name_ko": "카사딘",
+      "role": "암살자",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Shadowflame",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Banshee's Veil"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 암살자는 폭딜이 핵심입니다. 눈덩이 + 궁 콤보로 적 핵심 딜러를 제거하세요."
+    },
+    "Katarina": {
+      "name_ko": "카타리나",
+      "role": "암살자",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Shadowflame",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Banshee's Veil"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 암살자는 폭딜이 핵심입니다. 눈덩이 + 궁 콤보로 적 핵심 딜러를 제거하세요."
+    },
+    "Kayle": {
+      "name_ko": "케일",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Kayn": {
+      "name_ko": "케인",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Kennen": {
+      "name_ko": "케넨",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Khazix": {
+      "name_ko": "카직스",
+      "role": "암살자",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Youmuu's Ghostblade",
+        "Eclipse",
+        "Serylda's Grudge"
+      ],
+      "situational_items": [
+        "Edge of Night",
+        "Death's Dance",
+        "Black Cleaver"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Coup de Grace"
+        ]
+      },
+      "tips": "칼바람에서 AD 암살자는 진입이 어렵습니다. 후방 원딜 암살에 집중하고 눈덩이를 활용하세요."
+    },
+    "Kindred": {
+      "name_ko": "킨드레드",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Kled": {
+      "name_ko": "클레드",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "KogMaw": {
+      "name_ko": "코그모",
+      "role": "원딜",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Leblanc": {
+      "name_ko": "르블랑",
+      "role": "암살자",
+      "tier": "C",
+      "win_rate": 47.5,
+      "pick_rate": 3.2,
+      "core_items": [
+        "Shadowflame",
+        "Rabadon's Deathcap",
+        "Void Staff"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Banshee's Veil",
+        "Lich Bane"
+      ],
+      "boots": [
+        "Sorcerer's Shoes",
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Ultimate Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "W-Q 포킹이 안전한 주요 딜 패턴입니다. 무리한 진입은 금물, W 복귀 타이밍을 항상 염두에 두세요."
+    },
+    "LeeSin": {
+      "name_ko": "리 신",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Leona": {
+      "name_ko": "레오나",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Lillia": {
+      "name_ko": "릴리아",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Nashor's Tooth",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Shadowflame"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Tenacity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 빌드로 지속 전투에 강합니다. 존야가 핵심 아이템이며, 팀파이트 진입 타이밍을 잘 잡으세요."
+    },
+    "Lissandra": {
+      "name_ko": "리산드라",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Lucian": {
+      "name_ko": "루시안",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Lulu": {
+      "name_ko": "룰루",
+      "role": "서포터",
+      "tier": "A",
+      "win_rate": 52.8,
+      "pick_rate": 5.5,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > E > W > Q",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "E-W로 아군 보호가 최우선입니다. R은 이니시하는 아군이나 집중 공격받는 원딜에게 즉시 사용하세요."
+    },
+    "Lux": {
+      "name_ko": "럭스",
+      "role": "마법사",
+      "tier": "S",
+      "win_rate": 53.5,
+      "pick_rate": 9.8,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes",
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > E > Q > W",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "E 포킹이 핵심 딜 소스입니다. Q 바인딩 적중 시 E-R 원콤이 가능합니다. W 쉴드도 팀파이트에서 매우 유용합니다."
+    },
+    "Malphite": {
+      "name_ko": "말파이트",
+      "role": "탱커",
+      "tier": "A",
+      "win_rate": 52.8,
+      "pick_rate": 6.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Randuin's Omen"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > E > W",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Scorch"
+        ]
+      },
+      "tips": "R 궁극기 이니시 한 방이 게임을 결정합니다. 3인 이상 적중을 노리세요. 풀탱크 빌드를 추천합니다."
+    },
+    "Malzahar": {
+      "name_ko": "말자하",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Maokai": {
+      "name_ko": "마오카이",
+      "role": "탱커",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "MasterYi": {
+      "name_ko": "마스터 이",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Mel": {
+      "name_ko": "멜",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Milio": {
+      "name_ko": "밀리오",
+      "role": "서포터",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "아군 보호와 유틸리티가 핵심입니다. 힐/쉴드를 극대화하는 서포터 빌드를 추천합니다."
+    },
+    "MissFortune": {
+      "name_ko": "미스 포츈",
+      "role": "원딜",
+      "tier": "A",
+      "win_rate": 53.0,
+      "pick_rate": 8.0,
+      "core_items": [
+        "Youmuu's Ghostblade",
+        "The Collector",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Lord Dominik's Regards",
+        "Mortal Reminder",
+        "Edge of Night"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity",
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > E > W",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Dark Harvest",
+        "primary_runes": [
+          "Taste of Blood",
+          "Eyeball Collection",
+          "Ultimate Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "R이 칼바람 최강 궁극기 중 하나입니다. 좁은 지형에서 궁 각도 잡기가 핵심. E 슬로우 후 R이 효과적입니다."
+    },
+    "MonkeyKing": {
+      "name_ko": "오공",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Mordekaiser": {
+      "name_ko": "모데카이저",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Nashor's Tooth",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Shadowflame"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Tenacity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 빌드로 지속 전투에 강합니다. 존야가 핵심 아이템이며, 팀파이트 진입 타이밍을 잘 잡으세요."
+    },
+    "Morgana": {
+      "name_ko": "모르가나",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.5,
+      "pick_rate": 6.2,
+      "core_items": [
+        "Liandry's Torment",
+        "Zhonya's Hourglass",
+        "Rylai's Crystal Scepter"
+      ],
+      "situational_items": [
+        "Morellonomicon",
+        "Void Staff",
+        "Banshee's Veil"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "W 장판 + 리안드리 시너지가 핵심 딜입니다. E 블랙쉴드로 아군 CC를 해제해주세요. 존야 + R 콤보도 강력합니다."
+    },
+    "Naafiri": {
+      "name_ko": "나피리",
+      "role": "암살자",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Youmuu's Ghostblade",
+        "Eclipse",
+        "Serylda's Grudge"
+      ],
+      "situational_items": [
+        "Edge of Night",
+        "Death's Dance",
+        "Black Cleaver"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Coup de Grace"
+        ]
+      },
+      "tips": "칼바람에서 AD 암살자는 진입이 어렵습니다. 후방 원딜 암살에 집중하고 눈덩이를 활용하세요."
+    },
+    "Nami": {
+      "name_ko": "나미",
+      "role": "서포터",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "아군 보호와 유틸리티가 핵심입니다. 힐/쉴드를 극대화하는 서포터 빌드를 추천합니다."
+    },
+    "Nasus": {
+      "name_ko": "나서스",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Nautilus": {
+      "name_ko": "노틸러스",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Neeko": {
+      "name_ko": "니코",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Nidalee": {
+      "name_ko": "니달리",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 51.5,
+      "pick_rate": 4.8,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Zhonya's Hourglass",
+        "Lich Bane"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "Q > E > W",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Dark Harvest",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "장거리 Q 창이 핵심 딜 소스입니다. 변신 돌진은 매우 위험하므로 가급적 인간 폼을 유지하세요. E 힐도 유용합니다."
+    },
+    "Nilah": {
+      "name_ko": "닐라",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Nocturne": {
+      "name_ko": "녹턴",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Nunu": {
+      "name_ko": "누누와 윌럼프",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Olaf": {
+      "name_ko": "올라프",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Orianna": {
+      "name_ko": "오리아나",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Ornn": {
+      "name_ko": "오른",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Pantheon": {
+      "name_ko": "판테온",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Poppy": {
+      "name_ko": "뽀삐",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Pyke": {
+      "name_ko": "파이크",
+      "role": "서포터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "아군 보호와 유틸리티가 핵심입니다. 힐/쉴드를 극대화하는 서포터 빌드를 추천합니다."
+    },
+    "Qiyana": {
+      "name_ko": "키아나",
+      "role": "암살자",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Youmuu's Ghostblade",
+        "Eclipse",
+        "Serylda's Grudge"
+      ],
+      "situational_items": [
+        "Edge of Night",
+        "Death's Dance",
+        "Black Cleaver"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Coup de Grace"
+        ]
+      },
+      "tips": "칼바람에서 AD 암살자는 진입이 어렵습니다. 후방 원딜 암살에 집중하고 눈덩이를 활용하세요."
+    },
+    "Quinn": {
+      "name_ko": "퀸",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Rakan": {
+      "name_ko": "라칸",
+      "role": "서포터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "아군 보호와 유틸리티가 핵심입니다. 힐/쉴드를 극대화하는 서포터 빌드를 추천합니다."
+    },
+    "Rammus": {
+      "name_ko": "람머스",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "RekSai": {
+      "name_ko": "렉사이",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Rell": {
+      "name_ko": "렐",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Renata": {
+      "name_ko": "레나타 글라스크",
+      "role": "서포터",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "아군 보호와 유틸리티가 핵심입니다. 힐/쉴드를 극대화하는 서포터 빌드를 추천합니다."
+    },
+    "Renekton": {
+      "name_ko": "레넥톤",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Rengar": {
+      "name_ko": "렝가",
+      "role": "암살자",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Youmuu's Ghostblade",
+        "Eclipse",
+        "Serylda's Grudge"
+      ],
+      "situational_items": [
+        "Edge of Night",
+        "Death's Dance",
+        "Black Cleaver"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Coup de Grace"
+        ]
+      },
+      "tips": "칼바람에서 AD 암살자는 진입이 어렵습니다. 후방 원딜 암살에 집중하고 눈덩이를 활용하세요."
+    },
+    "Riven": {
+      "name_ko": "리븐",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Rumble": {
+      "name_ko": "럼블",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Nashor's Tooth",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Shadowflame"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Tenacity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 빌드로 지속 전투에 강합니다. 존야가 핵심 아이템이며, 팀파이트 진입 타이밍을 잘 잡으세요."
+    },
+    "Ryze": {
+      "name_ko": "라이즈",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Samira": {
+      "name_ko": "사미라",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.5,
+      "pick_rate": 5.0,
+      "core_items": [
+        "Bloodthirster",
+        "Infinity Edge",
+        "The Collector"
+      ],
+      "situational_items": [
+        "Lord Dominik's Regards",
+        "Death's Dance",
+        "Guardian Angel"
+      ],
+      "boots": [
+        "Berserker's Greaves",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > E > W",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Domination",
+        "secondary_runes": [
+          "Taste of Blood",
+          "Treasure Hunter"
+        ]
+      },
+      "tips": "S등급 궁이 팀파이트 핵심입니다. E로 적 사이를 넘나들며 콤보를 쌓으세요. W로 투사체 방어도 가능합니다."
+    },
+    "Sejuani": {
+      "name_ko": "세주아니",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Senna": {
+      "name_ko": "세나",
+      "role": "서포터",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "아군 보호와 유틸리티가 핵심입니다. 힐/쉴드를 극대화하는 서포터 빌드를 추천합니다."
+    },
+    "Seraphine": {
+      "name_ko": "세라핀",
+      "role": "서포터",
+      "tier": "S",
+      "win_rate": 55.5,
+      "pick_rate": 8.5,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Rylai's Crystal Scepter",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > E > W > Q",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "W 광역 힐+쉴드가 칼바람에서 극강입니다. R은 5인 적중을 노리세요. 서포터 빌드가 풀AP보다 승률이 높습니다."
+    },
+    "Sett": {
+      "name_ko": "세트",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.2,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Black Cleaver",
+        "Death's Dance",
+        "Sterak's Gage"
+      ],
+      "situational_items": [
+        "Dead Man's Plate",
+        "Spirit Visage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Overgrowth"
+        ]
+      },
+      "tips": "W 방패가 핵심 생존기입니다. R로 적 탱커를 후방에 던져 진형을 붕괴시키세요. 눈덩이가 필수입니다."
+    },
+    "Shaco": {
+      "name_ko": "샤코",
+      "role": "암살자",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Shadowflame",
+        "Zhonya's Hourglass",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Lich Bane",
+        "Banshee's Veil"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "AP 암살자는 폭딜이 핵심입니다. 눈덩이 + 궁 콤보로 적 핵심 딜러를 제거하세요."
+    },
+    "Shen": {
+      "name_ko": "쉔",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Shyvana": {
+      "name_ko": "쉬바나",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Singed": {
+      "name_ko": "신지드",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Sion": {
+      "name_ko": "사이온",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Sivir": {
+      "name_ko": "시비르",
+      "role": "원딜",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Skarner": {
+      "name_ko": "스카너",
+      "role": "탱커",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Smolder": {
+      "name_ko": "스몰더",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Sona": {
+      "name_ko": "소나",
+      "role": "서포터",
+      "tier": "S",
+      "win_rate": 54.8,
+      "pick_rate": 7.0,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Lich Bane",
+        "Mikael's Blessing"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "칼바람 너프가 심하지만 여전히 최강급입니다. W 힐+쉴드를 극대화하세요. R로 이니시 또는 카운터 이니시가 가능합니다."
+    },
+    "Soraka": {
+      "name_ko": "소라카",
+      "role": "서포터",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "아군 보호와 유틸리티가 핵심입니다. 힐/쉴드를 극대화하는 서포터 빌드를 추천합니다."
+    },
+    "Swain": {
+      "name_ko": "스웨인",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Sylas": {
+      "name_ko": "사일러스",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Syndra": {
+      "name_ko": "신드라",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "TahmKench": {
+      "name_ko": "탐 켄치",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Taliyah": {
+      "name_ko": "탈리야",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Talon": {
+      "name_ko": "탈론",
+      "role": "암살자",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Youmuu's Ghostblade",
+        "Eclipse",
+        "Serylda's Grudge"
+      ],
+      "situational_items": [
+        "Edge of Night",
+        "Death's Dance",
+        "Black Cleaver"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Coup de Grace"
+        ]
+      },
+      "tips": "칼바람에서 AD 암살자는 진입이 어렵습니다. 후방 원딜 암살에 집중하고 눈덩이를 활용하세요."
+    },
+    "Taric": {
+      "name_ko": "타릭",
+      "role": "서포터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Locket of the Iron Solari",
+        "Warmog's Armor",
+        "Dead Man's Plate"
+      ],
+      "situational_items": [
+        "Thornmail",
+        "Spirit Visage",
+        "Gargoyle Stoneplate"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Boots of Swiftness"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Second Wind",
+          "Unflinching"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심입니다. 눈덩이를 적극 활용하여 팀파이트를 시작하세요."
+    },
+    "Teemo": {
+      "name_ko": "티모",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 51.8,
+      "pick_rate": 5.2,
+      "core_items": [
+        "Nashor's Tooth",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Liandry's Torment",
+        "Zhonya's Hourglass"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > E > Q > W",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Dark Harvest",
+        "primary_runes": [
+          "Cheap Shot",
+          "Eyeball Collection",
+          "Ultimate Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Scorch"
+        ]
+      },
+      "tips": "R 버섯을 체력 팩 위와 부시에 설치하세요. Q 실명으로 원딜을 무력화할 수 있습니다."
+    },
+    "Thresh": {
+      "name_ko": "쓰레쉬",
+      "role": "서포터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.0,
+      "core_items": [
+        "Locket of the Iron Solari",
+        "Warmog's Armor",
+        "Dead Man's Plate"
+      ],
+      "situational_items": [
+        "Thornmail",
+        "Spirit Visage",
+        "Gargoyle Stoneplate"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Boots of Swiftness"
+      ],
+      "skill_order": "R > Q > E > W",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Second Wind",
+          "Unflinching"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "Q 갈고리와 E로 적 포지션을 붕괴시키세요. W 등불로 아군 구출이 가능합니다. 눈덩이 + Q 콤보가 강력합니다."
+    },
+    "Tristana": {
+      "name_ko": "트리스타나",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Trundle": {
+      "name_ko": "트런들",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Tryndamere": {
+      "name_ko": "트린다미어",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "TwistedFate": {
+      "name_ko": "트위스티드 페이트",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Twitch": {
+      "name_ko": "트위치",
+      "role": "원딜",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Udyr": {
+      "name_ko": "우디르",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Urgot": {
+      "name_ko": "우르곳",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Varus": {
+      "name_ko": "바루스",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Vayne": {
+      "name_ko": "베인",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Veigar": {
+      "name_ko": "베이가",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 53.5,
+      "pick_rate": 7.5,
+      "core_items": [
+        "Shadowflame",
+        "Rabadon's Deathcap",
+        "Void Staff"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Banshee's Veil",
+        "Cosmic Drive"
+      ],
+      "boots": [
+        "Sorcerer's Shoes",
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Dark Harvest",
+        "primary_runes": [
+          "Cheap Shot",
+          "Eyeball Collection",
+          "Ultimate Hunter"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Manaflow Band",
+          "Transcendence"
+        ]
+      },
+      "tips": "패시브로 AP가 무한 스케일링됩니다. E 우리를 좁은 길목에 설치하여 전투를 결정하세요. 후반 최강 챔피언입니다."
+    },
+    "Velkoz": {
+      "name_ko": "벨코즈",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Vex": {
+      "name_ko": "벡스",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Vi": {
+      "name_ko": "바이",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Viego": {
+      "name_ko": "비에고",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Viktor": {
+      "name_ko": "빅토르",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.8,
+      "pick_rate": 5.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Lich Bane"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > E > Q > W",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "E 레이저 포킹이 핵심입니다. 업그레이드 순서는 E > Q > W. R은 광역 딜과 진형 방해용으로 사용하세요."
+    },
+    "Vladimir": {
+      "name_ko": "블라디미르",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Volibear": {
+      "name_ko": "볼리베어",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Warwick": {
+      "name_ko": "워윅",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Xayah": {
+      "name_ko": "자야",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Xerath": {
+      "name_ko": "제라스",
+      "role": "마법사",
+      "tier": "S",
+      "win_rate": 54.5,
+      "pick_rate": 7.8,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Morellonomicon",
+        "Banshee's Veil"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "최장거리 포킹 챔피언입니다. Q와 W로 안전하게 딜하세요. R은 쿨타임마다 적극 사용하면 효과적입니다."
+    },
+    "XinZhao": {
+      "name_ko": "신 짜오",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Yasuo": {
+      "name_ko": "야스오",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Yone": {
+      "name_ko": "요네",
+      "role": "파이터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Yorick": {
+      "name_ko": "요릭",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Yunara": {
+      "name_ko": "유나라",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Yuumi": {
+      "name_ko": "유미",
+      "role": "서포터",
+      "tier": "C",
+      "win_rate": 48.0,
+      "pick_rate": 3.5,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "아군 보호와 유틸리티가 핵심입니다. 힐/쉴드를 극대화하는 서포터 빌드를 추천합니다."
+    },
+    "Zaahen": {
+      "name_ko": "자헨",
+      "role": "파이터",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Eclipse",
+        "Black Cleaver",
+        "Death's Dance"
+      ],
+      "situational_items": [
+        "Spirit Visage",
+        "Sterak's Gage",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Plated Steelcaps",
+        "Mercury's Treads"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Conqueror",
+        "primary_runes": [
+          "Triumph",
+          "Legend: Tenacity",
+          "Last Stand"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Second Wind",
+          "Revitalize"
+        ]
+      },
+      "tips": "눈덩이를 적극 활용하여 접근하세요. 칼바람에서 근접 챔피언은 진입 타이밍이 핵심입니다."
+    },
+    "Zac": {
+      "name_ko": "자크",
+      "role": "탱커",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Warmog's Armor",
+        "Thornmail",
+        "Spirit Visage"
+      ],
+      "situational_items": [
+        "Randuin's Omen",
+        "Gargoyle Stoneplate",
+        "Frozen Heart"
+      ],
+      "boots": [
+        "Mercury's Treads",
+        "Plated Steelcaps"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Resolve",
+        "keystone": "Aftershock",
+        "primary_runes": [
+          "Font of Life",
+          "Conditioning",
+          "Overgrowth"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Legend: Tenacity"
+        ]
+      },
+      "tips": "이니시와 CC가 핵심 역할입니다. 워모그로 체력 회복 후 전투에 참여하세요."
+    },
+    "Zed": {
+      "name_ko": "제드",
+      "role": "암살자",
+      "tier": "C",
+      "win_rate": 46.5,
+      "pick_rate": 3.0,
+      "core_items": [
+        "Youmuu's Ghostblade",
+        "Eclipse",
+        "Serylda's Grudge"
+      ],
+      "situational_items": [
+        "Edge of Night",
+        "Death's Dance",
+        "Black Cleaver"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > Q > E > W",
+      "runes": {
+        "primary_tree": "Domination",
+        "keystone": "Electrocute",
+        "primary_runes": [
+          "Sudden Impact",
+          "Eyeball Collection",
+          "Treasure Hunter"
+        ],
+        "secondary_tree": "Precision",
+        "secondary_runes": [
+          "Triumph",
+          "Coup de Grace"
+        ]
+      },
+      "tips": "칼바람에서 성능이 떨어지는 편입니다. 후방 원딜 암살에 집중하고 그림자 복귀 타이밍을 잘 잡으세요."
+    },
+    "Zeri": {
+      "name_ko": "제리",
+      "role": "원딜",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Kraken Slayer",
+        "Phantom Dancer",
+        "Infinity Edge"
+      ],
+      "situational_items": [
+        "Bloodthirster",
+        "Lord Dominik's Regards",
+        "Mortal Reminder"
+      ],
+      "boots": [
+        "Berserker's Greaves"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Precision",
+        "keystone": "Lethal Tempo",
+        "primary_runes": [
+          "Presence of Mind",
+          "Legend: Alacrity",
+          "Coup de Grace"
+        ],
+        "secondary_tree": "Sorcery",
+        "secondary_runes": [
+          "Absolute Focus",
+          "Gathering Storm"
+        ]
+      },
+      "tips": "안전한 포지셔닝이 가장 중요합니다. 팀파이트에서 꾸준한 딜을 넣으세요."
+    },
+    "Ziggs": {
+      "name_ko": "직스",
+      "role": "마법사",
+      "tier": "S",
+      "win_rate": 57.0,
+      "pick_rate": 9.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Void Staff",
+        "Morellonomicon",
+        "Zhonya's Hourglass"
+      ],
+      "boots": [
+        "Sorcerer's Shoes",
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > Q > E > W",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "칼바람 최강 챔피언 중 하나입니다. Q 포킹 + R 광역 폭격이 강력합니다. W로 적 타워를 빠르게 철거하세요."
+    },
+    "Zilean": {
+      "name_ko": "질리언",
+      "role": "서포터",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Moonstone Renewer",
+        "Staff of Flowing Water",
+        "Ardent Censer"
+      ],
+      "situational_items": [
+        "Redemption",
+        "Mikael's Blessing",
+        "Warmog's Armor"
+      ],
+      "boots": [
+        "Ionian Boots of Lucidity"
+      ],
+      "skill_order": "R > W > Q > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Summon Aery",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Gathering Storm"
+        ],
+        "secondary_tree": "Resolve",
+        "secondary_runes": [
+          "Conditioning",
+          "Revitalize"
+        ]
+      },
+      "tips": "아군 보호와 유틸리티가 핵심입니다. 힐/쉴드를 극대화하는 서포터 빌드를 추천합니다."
+    },
+    "Zoe": {
+      "name_ko": "조이",
+      "role": "마법사",
+      "tier": "B",
+      "win_rate": 50.0,
+      "pick_rate": 4.5,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    },
+    "Zyra": {
+      "name_ko": "자이라",
+      "role": "마법사",
+      "tier": "A",
+      "win_rate": 52.0,
+      "pick_rate": 6.0,
+      "core_items": [
+        "Luden's Companion",
+        "Shadowflame",
+        "Rabadon's Deathcap"
+      ],
+      "situational_items": [
+        "Zhonya's Hourglass",
+        "Void Staff",
+        "Morellonomicon"
+      ],
+      "boots": [
+        "Sorcerer's Shoes"
+      ],
+      "skill_order": "R > Q > W > E",
+      "runes": {
+        "primary_tree": "Sorcery",
+        "keystone": "Arcane Comet",
+        "primary_runes": [
+          "Manaflow Band",
+          "Transcendence",
+          "Scorch"
+        ],
+        "secondary_tree": "Inspiration",
+        "secondary_runes": [
+          "Biscuit Delivery",
+          "Cosmic Insight"
+        ]
+      },
+      "tips": "스킬 포킹으로 안전하게 딜링하세요. 칼바람에서는 마나 관리와 포지셔닝이 중요합니다."
+    }
+  }
+}
